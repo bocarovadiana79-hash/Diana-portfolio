@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Diana Bocharova</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="wrapper">
+
+  <!-- БОКОВОЕ МЕНЮ -->
+  <nav class="sidebar">
+    <div class="sidebar-logo">
+      <img src="images/Значок спбгэу.svg" alt="СПбГЭУ">
+    </div>
+
+    <ul class="nav-links">
+      <li>
+        <a href="#about" class="nav-link active">
+          <img src="images/иконка обомне.svg" class="nav-icon-img" alt="">
+          Обо мне
+        </a>
+      </li>
+      <li>
+        <a href="#projects" class="nav-link">
+          <img src="images/иконка проекты.svg" class="nav-icon-img" alt="">
+          Проекты
+        </a>
+      </li>
+      <li>
+        <a href="#achievements" class="nav-link">
+          <img src="images/достижения иконка.svg" class="nav-icon-img" alt="">
+          Достижения
+        </a>
+      </li>
+      <li>
+        <a href="#contacts" class="nav-link">
+          <img src="images/иконка телефон.svg" class="nav-icon-img" alt="">
+          Контакты
+        </a>
+      </li>
+    </ul>
+
+    <div class="sidebar-footer">
+      <p>© 2026 Diana Bocharova</p>
+    </div>
+  </nav>
+
+  <!-- ОСНОВНОЙ КОНТЕНТ -->
+  <main class="main-content">
+
+    <!-- СЕКЦИЯ 1: ОБО МНЕ -->
+    <section id="about" class="section">
+        <div class="about-left">
+            <h1>Hello! <span class="sparkle">✦</span></h1>
+            <p>Меня зовут <span class="highlight">Диана</span>.</p>
+            <p>Я — студентка 3 курса СПбГЭУ.<br>
+            Учусь по направленности математическое моделирование и анализ данных в экономике.<br>
+            Анализирую данные, строю модели, нахожу смысл в цифрах :)</p>
+            <div class="skills-tags">
+                <span class="tag">
+                    <img src="images/Python.svg" alt="Python">Python
+                </span>
+                <span class="tag">
+                     <img src="images/sql.svg" alt="SQL">SQL
+                </span>
+                <span class="tag">
+                    <img src="images/excel.svg" alt="Excel">Excel
+                </span>
+                <span class="tag">
+                    <img src="images/pix bi.svg" alt="Pix BI">Pix BI
+                </span>
+            </div>
+        </div>
+        
+        <div class="about-right">
+            <div class="about-decoration">
+                <img src="images/линейный гр.svg" alt="" class="deco-chart deco-chart-line">
+                <img src="images/столбч.svg" alt="" class="deco-chart deco-chart-bar">
+                <img src="images/круговая.svg" alt="" class="deco-chart deco-chart-pie">
+                <img src="images/звезда.svg" alt="" class="deco-star deco-star-1">
+                <img src="images/звезда поменьше.svg" alt="" class="deco-star deco-star-2">
+                <img src="images/фигурка меня.svg" alt="Диана" class="about-figure">
+                <img src="images/Квадратики.png" alt="" class="deco-squares">
+            </div>
+        </div>
+    </section>
+
+    <!-- СЕКЦИЯ 2: ПРОЕКТЫ -->
+<section id="projects" class="section">
+  <h2>Проекты</h2>
+
+  <!-- ПРОЕКТ 1 -->
+  <div class="project-card expanded">
+
+    <div class="project-header">
+      <div class="project-header-left">
+        <h3>Эконометрическое моделирование онкологии Краснодарского края</h3>
+        <p>В данном проекте была построена модель заболеваемости злокачественными новообразованиями (ЗНО) в Краснодарском крае за 2 периода: с 2002 по 2024 и с 2004 по 2024. В качестве факторов влияющих на количество ЗНО были рассмотрены:</p>
+        <ul class="project-vars">
+          <li><span class="var-name">vich</span> — число больных с впервые в жизни установленным диагнозом ВИЧ-инфекции на 100 000 человек</li>
+          <li><span class="var-name">doc</span> — численность врачей всех специальностей на 100 000 человек</li>
+          <li><span class="var-name">gorod_nasel</span> — доля городского населения, проживающего в регионе</li>
+          <li><span class="var-name">avto</span> — число собственных легковых автомобилей на 1 000 человек</li>
+          <li><span class="var-name">area</span> — расчетный показатель, описывающий экологическое состояние воздуха</li>
+          <li><span class="var-name">water</span> — расчетный показатель, описывающий экологическое состояние водных объектов</li>
+          <li><span class="var-name">old</span> — доля жителей старше трудоспособного возраста</li>
+        </ul>
+      </div>
+      <div class="project-header-right">
+        <img src="images/Квадратики.png" alt="" class="proj-squares">
+        <img src="images/звезда.svg" alt="" class="proj-star-1">
+        <img src="images/звезда поменьше.svg" alt="" class="proj-star-2">
+        <img src="images/фигурка меня.svg" alt="" class="project-figure">
+      </div>
+    </div>
+
+    <!-- ГРАФИКИ -->
+    <div class="project-charts">
+      <div class="chart-box chart-box-wide">
+        <img src="images/Динамика заболеваемости.svg" alt="Динамика заболеваемости ЗНО">
+      </div>
+      <div class="chart-box chart-box-square">
+        <img src="images/Матрица 1.svg" alt="Корреляционная матрица 1">
+      </div>
+      <div class="chart-box chart-box-square">
+        <img src="images/Матрица 2.svg" alt="Корреляционная матрица 2">
+      </div>
+    </div>
+
+    <!-- МОДЕЛЬ И ВЫВОД -->
+<div class="p1-results">
+  <div class="p1-results-inner">
+    <div class="p1-result-col">
+      <p class="p1-result-title">Лучшая модель</p>
+      <img src="images/Формула модели.svg" alt="Формула" class="formula-img">
+      <p class="p1-result-text">При изменении количества собственных легковых автомобилей на 1 пункт на 1 000 человек количество новых случаев ЗНО изменится в среднем в 1,002 раза</p>
+    </div>
+    <div class="p1-divider"></div>
+    <div class="p1-result-col">
+      <p class="p1-result-title">Вывод</p>
+      <p class="p1-result-text">В результате наилучшее качество объяснения динамики заболеваемости ЗНО обеспечила модель с количеством легковых автомобилей на 1000 человек (R²=0,904, MAPE=0,409%). Также значимое влияние показали численность врачей, заболеваемость ВИЧ и доля населения старше трудоспособного возраста. Во всех моделях влияние пандемии COVID-19 учтено через фиктивные переменные за 2020–2021 годы.</p>
+    </div>
+  </div>
+</div>
+
+  </div>
+
+  <!-- ПРОЕКТ 2 -->
+<div class="project-card expanded project-2">
+
+  <div class="p2-header">
+    <div class="p2-header-left">
+      <h3>Исследование продаж билетов авиакомпании</h3>
+      <p>Исследование посвящено анализу продаж авиабилетов на основе датасета из 50 000 транзакций за период октябрь 2021 — сентябрь 2022 года. В ходе работы была проведена предобработка данных: исправлены типы, заполнены пропуски, удалены дубликаты и выбросы. Затем выполнен исследовательский анализ: изучена динамика продаж и выручки по месяцам и сезонам, проверены статистические гипотезы о различии выручки между группами покупателей и сезонами. Дополнительно определены топ-10 популярных направлений для внутренних и международных рейсов и построена матрица корреляций для выявления факторов, влияющих на выручку.</p>
+    </div>
+    <div class="p2-header-right">
+      <img src="images/звезда.svg" alt="" class="p2-star-1">
+      <img src="images/звезда поменьше.svg" alt="" class="p2-star-2">
+      <img src="images/Квадратики.png" alt="" class="p2-squares">
+      <img src="images/фигурка меня.svg" alt="" class="p2-figure">
+    </div>
+  </div>
+
+  <!-- ГРАФИКИ РЯД 1 -->
+<div class="p2-charts-row">
+  <div class="p2-chart-box">
+    <img src="images/топ направлений.svg" alt="Топ направлений">
+  </div>
+  <div class="p2-chart-box">
+    <img src="images/выручка по сезонам.svg" alt="Выручка по сезонам">
+  </div>
+</div>
+
+<!-- ГРАФИКИ РЯД 2 -->
+<div class="p2-charts-row">
+  <div class="p2-chart-box p2-chart-small">
+    <img src="images/выручка по времени покупки.svg" alt="Выручка по времени покупки">
+  </div>
+  <div class="p2-chart-box p2-chart-large">
+    <img src="images/динамика выручки по ме.svg" alt="Динамика выручки">
+  </div>
+</div>
+
+<!-- РЕЗУЛЬТАТЫ -->
+<div class="p2-results">
+  <div class="p2-results-inner">
+    <div class="p2-result-col">
+      <p class="p2-result-title">Основные результаты</p>
+      <ul class="p2-vars">
+        <li>Обработано 50 000 записей</li>
+        <li>Удалены 169 дубликатов и менее 1% выбросов</li>
+        <li>Проведён анализ по 6 направлениям: сезонность, динамика, типы пассажиров, каналы продаж, маршруты, корреляции</li>
+        <li>Определены топ-10 маршрутов для ВВЛ и МВЛ отдельно</li>
+      </ul>
+    </div>
+    <div class="p2-divider"></div>
+    <div class="p2-result-col">
+      <p class="p2-result-title">Вывод</p>
+      <p>Основной вклад в выручку вносят взрослые пассажиры, внутренние рейсы и онлайн-покупки. Максимальная выручка приходится на летний сезон, минимальная — на зимний. Покупатели, берущие билеты заранее, платят статистически значимо больше, чем покупающие в последний момент. Среди маршрутов лидируют направления Москва — Сочи и Москва — Санкт-Петербург.</p>
+    </div>
+  </div>
+</div>
+
+</div>
+  <!-- ПРОЕКТ 3 -->
+  <div class="project-card coming-soon">
+    <h3>Проект в разработке</h3>
+    <p>Скоро здесь появится новый проект ✦</p>
+  </div>
+
+</section>
+
+    <!-- СЕКЦИЯ 3: ДОСТИЖЕНИЯ -->
+    <section id="achievements" class="section">
+
+  <!-- ШАПКА -->
+  <div class="ach-header">
+    <div class="ach-header-left">
+      <h2>Достижения</h2>
+      <p class="ach-subtitle">Научные исследования, публикации и призовые места в конференциях в сфере экономики</p>
+
+      <!-- СЧЁТЧИКИ -->
+      <div class="ach-stats">
+        <div class="ach-stat-box">
+          <img src="images/5 приз мест.svg" alt="" class="ach-stat-icon">
+          <p class="ach-stat-num">5</p>
+          <p class="ach-stat-label">призовых мест в конференциях</p>
+        </div>
+        <div class="ach-stat-box">
+          <img src="images/5 науч публ.svg" alt="" class="ach-stat-icon">
+          <p class="ach-stat-num">5</p>
+          <p class="ach-stat-label">научных публикаций</p>
+        </div>
+        <div class="ach-stat-box">
+          <img src="images/ключ направ.svg" alt="" class="ach-stat-icon">
+          <p class="ach-stat-num ach-stat-directions">Финансы, экономика, аналитика</p>
+          <p class="ach-stat-label">ключевые направления</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="ach-header-right">
+      <img src="images/декор кубок звезда файл.svg" alt="" class="ach-deco-icons">
+      <img src="images/поле звезд.svg" alt="" class="ach-deco-stars">
+      <img src="images/фигурка меня.svg" alt="" class="ach-figure">
+      <img src="images/книжки около фигурки.svg" alt="" class="ach-books">
+    </div>
+  </div>
+
+  <!-- НАГРАДЫ И ПУБЛИКАЦИИ -->
+  <div class="ach-bottom">
+
+    <!-- НАГРАДЫ -->
+    <div class="ach-block">
+      <p class="ach-block-title">
+        <img src="images/награды.svg" alt="" class="ach-block-icon">
+        Награды
+      </p>
+      <div class="ach-awards-grid">
+        <div class="award-card">
+          <img src="images/1 место.svg" alt="1 место" class="award-medal">
+          <p class="award-place">Диплом 1 место</p>
+          <p class="award-title">«Проблемы и перспективы развития системы зеленого финансирования в РФ»</p>
+        </div>
+        <div class="award-card">
+          <img src="images/1 место.svg" alt="1 место" class="award-medal">
+          <p class="award-place">Диплом 1 место</p>
+          <p class="award-title">«Лесная промышленность РФ: конкуренция и перспективы»</p>
+        </div>
+        <div class="award-card">
+          <img src="images/2 место.svg" alt="2 место" class="award-medal">
+          <p class="award-place">Диплом 2 место</p>
+          <p class="award-title">«Особенности взаимодействия стран БРИКС»</p>
+        </div>
+        <div class="award-card">
+          <img src="images/2 место.svg" alt="2 место" class="award-medal">
+          <p class="award-place">Диплом 2 место</p>
+          <p class="award-title">«Машинное обучение в оценке кредитного риска: новые подходы к скорингу заёмщиков»</p>
+        </div>
+        <div class="award-card">
+          <img src="images/3 место.svg" alt="3 место" class="award-medal">
+          <p class="award-place">Диплом 3 место</p>
+          <p class="award-title">«Понятие, предпосылки возникновения и развития глобализации»</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- ПУБЛИКАЦИИ -->
+    <div class="ach-block">
+      <p class="ach-block-title">
+        <img src="images/публикации.svg" alt="" class="ach-block-icon">
+        Публикации
+      </p>
+      <div class="ach-pubs">
+        <div class="pub-item">
+          <span class="pub-num">1</span>
+          <p>Бочарова Д.В., Чаплиев Г.Ю. «Проблемы и перспективы развития системы зелёного финансирования в РФ» // ФОРУМ ИННОВАЦИЙ И ПЕРЕДОВЫХ ИССЛЕДОВАНИЙ: сборник статей Международной научно-практической конференции.</p>
+        </div>
+        <div class="pub-item">
+          <span class="pub-num">2</span>
+          <p>Бочарова Д.В., Гвоздкова К.С., Селезнева В.А. Чаплиев Г.Ю. «Понятие, предпосылки возникновения и развития глобализации» // РАЗВИТИЕ СОВРЕМЕННОЙ НАУКИ И ОБРАЗОВАНИЯ: АКТУАЛЬНЫЕ ВОПРОСЫ, ДОСТИЖЕНИЯ И ИННОВАЦИИ: сборник статей XIV Международной научно-практической конференции.</p>
+        </div>
+        <div class="pub-item">
+          <span class="pub-num">3</span>
+          <p>Бочарова Д.В., Гвоздкова К.С., Селезнева В.А., Чаплиев Г.Ю. «Особенности взаимодействия стран БРИКС» // МОЛОДОЙ УЧЁНЫЙ: сборник статей XVIII Международной научно-практической конференции. В 2 ч. Ч. 2.</p>
+        </div>
+        <div class="pub-item">
+          <span class="pub-num">4</span>
+          <p>Бочарова Д.В., Гвоздкова К.С., Селезнева В.А., Чаплиев Г.Ю. «Лесная промышленность РФ: конкуренция и перспективы» // ВСЕРОССИЙСКАЯ СТУДЕНЧЕСКАЯ КОНФЕРЕНЦИЯ: сборник статей II Всероссийской научно-практической конференции.</p>
+        </div>
+        <div class="pub-item">
+          <span class="pub-num">5</span>
+          <p>Бочарова Д.В., Гвоздкова К.С., Селезнева В.А., Чаплиев Г.Ю. «Машинное обучение в оценке кредитного риска: новые подходы к скорингу заёмщиков» // ФИНАНСЫ И РЕАЛЬНЫЙ СЕКТОР ЭКОНОМИКИ В СОВРЕМЕННЫХ УСЛОВИЯХ: сборник статей VII Международной научно-практической конференции.</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+</section>
+
+    <!-- СЕКЦИЯ 4: КОНТАКТЫ -->
+<section id="contacts" class="section">
+
+  <div class="contacts-wrapper">
+    <div class="contacts-left">
+      <h2>Контакты</h2>
+      <p class="contacts-subtitle">Открыта к предложениям!</p>
+
+      <div class="contacts-cards">
+        <div class="contact-card">
+          <div class="contact-card-header">
+            <img src="images/мэйл.svg" alt="" class="contact-icon">
+            <span class="contact-type">Mail</span>
+          </div>
+          <p class="contact-value">b0charova.diana@yandex.ru</p>
+          <button onclick="copyToClipboard('b0charova.diana@yandex.ru', this)" class="contact-btn">→ Написать письмо</button>
+        </div>
+
+        <div class="contact-card contact-card-offset">
+          <div class="contact-card-header">
+            <img src="images/телеграмм.svg" alt="" class="contact-icon">
+            <span class="contact-type">Telegram</span>
+          </div>
+          <p class="contact-value">@d_diana0</p>
+          <a href="https://t.me/d_diana0" class="contact-btn">→ Связаться</a>
+        </div>
+
+        <div class="contact-card">
+          <div class="contact-card-header">
+            <img src="images/трубка.svg" alt="" class="contact-icon">
+            <span class="contact-type">Телефон</span>
+          </div>
+          <p class="contact-value">+7 (981) 143-99-86</p>
+          <button onclick="copyToClipboard('+7 (981) 143-99-86', this)" class="contact-btn">→ Позвонить</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="contacts-right">
+      <img src="images/звезда 2шт.svg" alt="" class="ct-star-1">
+      <img src="images/звезда 3шт.svg" alt="" class="ct-star-2">
+      <img src="images/звезда две розовые.svg" alt="" class="ct-star-3">
+      <img src="images/фигурка меня.svg" alt="" class="ct-figure">
+    </div>
+  </div>
+
+</section>
+  </main>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
