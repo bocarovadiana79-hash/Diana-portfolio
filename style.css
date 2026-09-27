@@ -769,3 +769,51 @@ button.contact-btn {
   cursor: pointer;
   width: 100%;
 }
+
+/* ===== ПРОКРУТКА: НАГРАДЫ И ПУБЛИКАЦИИ ===== */
+.ach-scroll-box {
+  height: 520px;
+  overflow-y: auto;
+  overflow-x: hidden;
+  padding-right: 10px;
+  scrollbar-width: thin;
+  scrollbar-color: #C89AAF #F3EFEA;
+}
+
+.ach-scroll-box::-webkit-scrollbar {
+  width: 10px;
+}
+
+.ach-scroll-box::-webkit-scrollbar-track {
+  background: #F3EFEA;
+  border-radius: 10px;
+}
+
+.ach-scroll-box::-webkit-scrollbar-thumb {
+  background: #C89AAF;
+  border-radius: 10px;
+  border: 2px solid #F3EFEA;
+}
+
+.ach-scroll-box::-webkit-scrollbar-thumb:hover {
+  background: var(--accent);
+}
+
+.ach-awards-scroll,
+.ach-pubs-scroll {
+  border-radius: 10px;
+}
+
+@media (max-width: 900px) {
+  .ach-bottom {
+    flex-direction: column;
+  }
+
+  .ach-block {
+    width: 100%;
+  }
+
+  .ach-scroll-box {
+    height: 430px;
+  }
+}
